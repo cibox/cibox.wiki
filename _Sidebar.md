@@ -1,24 +1,17 @@
-* **[[Home]]**
-* **[[Requirements]]**
-  * [[Provisioners|Requirements#provisioner-and-github-project-builder]]
-  * [[Vagrant box|Requirements#vagrant-box]]
-* **[[QUICKSTART]]**
-  * [[Jenkins provisioning|QUICKSTART#jenkins-provisioning]]
-  * [[Prepare GitHub project|QUICKSTART#prepare-github-project]]
-  * [[How to work with project files?|QUICKSTART#how-to-work-with-project-files]]
-  * [[Configure connection from Jenkins to GitHub|QUICKSTART#configure-connection-from-jenkins-to-github]]
-  * [[Create first PR on GitHub|QUICKSTART#create-first-pr-on-github]]
-  * [[hook_update_N path|Adopting-old-drupal-site-to-CI.-Switch-to-SQL-flow]]
-  * [[Securing CI server|QUICKSTART#securing-ci]]
+* **[Home](http://docs.cibox.tools/en/latest/)**
+* **[Requirements](http://docs.cibox.tools/en/latest/Requirements/)**
+  * [Provisioners](http://docs.cibox.tools/en/latest/Requirements/#provisioner-and-github-project-builder)
+  * [Vagrant box](http://docs.cibox.tools/en/latest/Requirements/#vagrant-box)
+* **[QUICKSTART](http://docs.cibox.tools/en/latest/Quickstart/)**
 * **[[About CIBox]]**
-  * [[Videos and presentations]]
+  * [Videos and presentations](http://docs.cibox.tools/en/latest/about/Videos-presentations/)
 * **[[Best Practices]]**
-  * [[CIBox roles API]]
-  * [[PHP and Drupal]]
-  * [[Naming convention]]
+  * [CIBox roles API](http://docs.cibox.tools/en/latest/Best-practices/CIBox-roles-API/)
+  * [PHP and Drupal](http://docs.cibox.tools/en/latest/Best-practices/PHP-and-Drupal/)
+  * [Naming convention](http://docs.cibox.tools/en/latest/Best-practices/Naming-convention/)
 * **[[Troubleshooting]]**
 * **[[Usage]]**
-  * [[How to reinstall your site]]
-  * [[How to use Vagrant box on Windows]]
-  * [[How to use compass on Windows]]
-  * [[How-to-eject-the-custom-code-for-drupal.org]]
+  * [How to reinstall your site](http://docs.cibox.tools/en/latest/usage/Reinstall-your-site/)
+  * [How to use Vagrant box on Windows](http://docs.cibox.tools/en/latest/usage/Use-Vagrant-box-on-Windows/)
+  * [How to use compass on Windows](http://docs.cibox.tools/en/latest/usage/use-compass-on-windows/)
+  * [How to eject the custom code for drupal.org](http://docs.cibox.tools/en/latest/usage/Eject-the-custom-code-for-drupal.org/)
