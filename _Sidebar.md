@@ -12,13 +12,10 @@
   * [[Securing CI server|QUICKSTART#securing-ci]]
 * **[[About CIBox]]**
   * [[Videos and presentations]]
-  * [[Roadmap]]
 * **[[Best Practices]]**
   * [[CIBox roles API]]
   * [[PHP and Drupal]]
   * [[Naming convention]]
-  * [[Javascript]]
-  * [[SCSS and SASS]]
 * **[[Troubleshooting]]**
 * **[[Usage]]**
   * [[How to reinstall your site]]

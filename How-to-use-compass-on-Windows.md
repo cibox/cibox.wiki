@@ -1,3 +1,1 @@
-> [Wiki](Home) ▸ [[Usage]] ▸ **How to use compass on Windows**
-
-https://www.youtube.com/watch?v=dwjFnQfISto
+This page has moved: http://docs.cibox.tools/en/latest/usage/use-compass-on-windows/
